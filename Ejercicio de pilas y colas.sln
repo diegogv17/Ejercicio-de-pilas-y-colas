@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ejercicio de pilas y colas", "Ejercicio de pilas y colas.csproj", "{A57B986F-A768-4613-82E0-4887F2A01BCA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Procesamiento de Tareas de Impresión", "..\Procesamiento de Tareas de Impresión\Procesamiento de Tareas de Impresión.csproj", "{28983531-6B70-463B-A2F1-6DE122F91A04}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gestión Dual de Tareas", "..\Gestión Dual de Tareas\Gestión Dual de Tareas.csproj", "{C9CA3276-3A8E-422C-88D4-C00F15C52073}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Ejercicios", "Ejercicios", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A57B986F-A768-4613-82E0-4887F2A01BCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A57B986F-A768-4613-82E0-4887F2A01BCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A57B986F-A768-4613-82E0-4887F2A01BCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A57B986F-A768-4613-82E0-4887F2A01BCA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28983531-6B70-463B-A2F1-6DE122F91A04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28983531-6B70-463B-A2F1-6DE122F91A04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28983531-6B70-463B-A2F1-6DE122F91A04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28983531-6B70-463B-A2F1-6DE122F91A04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9CA3276-3A8E-422C-88D4-C00F15C52073}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9CA3276-3A8E-422C-88D4-C00F15C52073}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9CA3276-3A8E-422C-88D4-C00F15C52073}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9CA3276-3A8E-422C-88D4-C00F15C52073}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A57B986F-A768-4613-82E0-4887F2A01BCA} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{28983531-6B70-463B-A2F1-6DE122F91A04} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{C9CA3276-3A8E-422C-88D4-C00F15C52073} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8B66D765-1189-43D2-BD00-E689EAA6BA4D}
+	EndGlobalSection
+EndGlobal
